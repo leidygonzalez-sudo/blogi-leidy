@@ -1,0 +1,28 @@
+:root {
+    --cor-primaria: #183c63;
+    --cor-secundaria:#3782d2;
+     --cur-fundo:#ffffff;
+     --cor-texto:#151428;
+     --cor--contraste:#f3eef7;
+     --cor-botao:#f9f9f9;
+
+}
+header{
+    background-color:var[--cor--primaria];
+    color:ver{var(--cor--contraste);
+        text-align:center;
+        margin:0 auto;
+        padding:16px;
+
+
+main{
+background-color: var[--cur-fundo];
+color:ver[--cor--primaria];
+margin:0 auto;
+padding-flex;
+-ms-flex-wrap;
+
+
+article[
+    display: flex;
+    box-shdaow: 2px 2px 10px #rgbo{0,0,0,0.3};
